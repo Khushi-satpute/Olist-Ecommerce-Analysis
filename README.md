@@ -1,73 +1,66 @@
 # Olist E-Commerce Sales Analysis
 
 ## Project Overview
-This project focuses on analyzing the Brazilian E-Commerce Public Dataset by Olist using MySQL and Power BI.
+This project focuses on analyzing Brazilian e-commerce sales data to understand sales performance, customer activity, order status, payment methods, and regional sales trends.
 
-The main objective is to understand e-commerce sales performance, order trends, customer behavior, payment methods, and regional sales distribution through SQL analysis and an interactive Power BI dashboard.
-
-## Tools & Technologies
-- **MySQL 8.0** – Data cleaning, data analysis, joins, aggregations and SQL queries.
-- **Microsoft Power BI** – Data visualization, dashboard creation and interactive filtering.
-- **Microsoft Excel** – Data inspection and preparation.
+The project uses MySQL for data cleaning and SQL analysis and Power BI to build an interactive dashboard that presents meaningful business insights.
 
 ## Dataset
-The project uses the Brazilian E-Commerce Public Dataset by Olist.
+- **Dataset:** Brazilian E-Commerce Public Dataset by Olist
+- **Source:** [Kaggle – Olist E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- **Tools:** MySQL 8.0, MySQL Workbench, Power BI
 
-The dataset contains information about:
-- Customers
-- Orders
-- Order items
-- Payments
-- Products
-- Sellers
-- Reviews
-- Geolocation
-- Product category translations
+## Data Cleaning and Preparation
+The dataset was prepared and cleaned using SQL before being used for analysis and dashboard development.
 
-Dataset source: [Brazilian E-Commerce Public Dataset by Olist – Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+## Key Performance Indicators (KPIs)
 
-## Data Cleaning & Preparation
-- Imported the dataset into MySQL.
-- Cleaned and prepared the order data.
-- Checked missing values and duplicate records.
-- Prepared tables for analysis.
-- Connected related tables using appropriate keys.
+| Metric | Result |
+|---|---:|
+| Total Orders | 99,441 |
+| Total Sales Revenue | R$ 13,221,498.11 |
+| Delivered Orders | 96,478 |
+| Total Unique Customers | Approximately 96K |
+| Average Orders per Customer | 1.00 |
 
-## SQL Analysis
-The analysis covers:
-- Total sales revenue
-- Total orders and delivered orders
-- Sales by customer state
-- Orders by order status
-- Payment method analysis
-- Average order value
-- Monthly sales trends
-- Top 10 product categories by sales
-- Customer analysis
+## Dashboard Analysis
 
-## Power BI Dashboard
-An interactive dashboard was created to present the key business insights.
+The Power BI dashboard includes the following analysis:
 
-Dashboard features:
-- KPI cards
-- Sales by state
-- Orders by status
-- Payment method breakdown
-- Monthly sales trend
-- Top 10 product categories
-- Customer metrics
-- Interactive date slicer
+1. **Monthly Sales Trend:** Analyzes sales revenue over time.
+2. **Orders by Status:** Shows the distribution of orders across different statuses.
+3. **Payment Value by Payment Method:** Compares payment values across payment types.
+4. **Sales by State:** Identifies states contributing the most sales revenue.
+5. **Top 10 Product Categories by Sales:** Highlights the highest-revenue product categories.
+6. **Average Order Value by State:** Compares average order value across Brazilian states.
 
-### Power BI File
-[View / Download the Olist Power BI Dashboard](https://drive.google.com/file/d/1LGfAGeoDoQiCClXukBpRV3dngclosN3P/view?usp=drive_link)
+## Interactive Filters
+- Order Date
+- Order Status
 
+## Power BI Dashboard File
 
-## Key Learning Outcomes
-- Working with relational datasets.
-- Writing SQL queries using joins and aggregate functions.
-- Understanding e-commerce business metrics.
-- Creating interactive dashboards in Power BI.
-- Presenting data-driven business insights.
+The Power BI dashboard file (`.pbix`) is available here:
+
+[View / Download Olist E-Commerce Dashboard](https://drive.google.com/file/d/1LGfAGeoDoQiCClXukBpRV3dngclosN3P/view?usp=drive_link)
+
+## Tools and Technologies
+- MySQL 8.0
+- MySQL Workbench
+- SQL
+- Power BI
+
+## Skills Demonstrated
+- SQL Data Cleaning
+- Data Analysis using MySQL
+- SQL Joins and Aggregate Functions
+- Business Data Analysis
+- Data Visualization
+- Power BI Dashboard Development
+- KPI Analysis
 
 ## Conclusion
-This project helped me apply SQL and Power BI skills to a real-world e-commerce dataset and understand how data analysis can support business decision-making.
+This project helped me understand how SQL and Power BI can be used together to analyze e-commerce data, identify sales trends, compare regional performance, and present business insights through an interactive dashboard.
+
+## Author
+Aspiring Data Analyst
